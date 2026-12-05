@@ -26,7 +26,7 @@
 
 $${\color{#F2F2F2} ✙   ۪۪۪꒰   t . \ Xavier  ╱ Xav ╱ or \ Jake ︵}$$<br>
 $${\color{#F2F2F2} ︶︶  ˚̣̣̣\ He \ ╱ They \  / prns \  𓏵◞  \ }$$<br>
-$${\color{#F2F2F2} ♡⏝⸝⸝ \ 5teen \ + \ 694 \ tritype \ ⠀ 𓏏}$$<br>
+$${\color{#F2F2F2} ♡⏝⸝⸝ \ 6teen \ + \ 694 \ tritype \ ⠀ 𓏏}$$<br>
 $${\color{#}◞ 𓏼 \ c + h\ encouraged \ ︶  -13  \ dni  ꒱
 }$$<br>
 $${\color{#F2F2F2} ◜ㅤlinks / socials ! \ ◞}$$<br>
